@@ -1,0 +1,41 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+}
+
+.container{
+    height: 500px;
+    width: 800px;
+    background-color: rgb(235, 173, 252);
+    border: 2px solid black;
+    border-radius: 15px;
+
+    display: flex;
+}
+
+.buttons{
+    height: 20px;
+    width: 200px;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: flex-start;
+    
+
+    margin-top: 30px;
+    margin-left: 30px;
+}
+
+.but{
+    width: 60px;
+}

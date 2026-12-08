@@ -137,4 +137,4 @@ function playGame(){
     }
 }
 
-playGame();
+// playGame();
